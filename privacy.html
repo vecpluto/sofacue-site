@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SofaCue Privacy Policy | 隐私政策</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #11100e;
+      --card: #1c1916;
+      --text: #f3efe9;
+      --muted: #b6ada1;
+      --accent: #f3a847;
+      --border: #332d26;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #faf8f5;
+        --card: #ffffff;
+        --text: #1c1916;
+        --muted: #665e54;
+        --accent: #c57614;
+        --border: #e5dfd6;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    h1 { font-size: 28px; margin-bottom: 6px; }
+    .subtitle { color: var(--muted); margin-bottom: 24px; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+    h2 { font-size: 18px; color: var(--accent); margin-top: 0; }
+    ul { padding-left: 20px; margin-bottom: 0; }
+    li + li { margin-top: 8px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>SofaCue Privacy Policy / 隐私政策</h1>
+  <p class="subtitle">Last updated: December 10, 2026 · Local-First Smart TV Remote</p>
+
+  <section>
+    <h2>English — Zero Data Collection Architecture</h2>
+    <ul>
+      <li><strong>No Accounts, No Cloud Servers, No Analytics:</strong> SofaCue does not require an account, does not operate any backend tracking servers, and includes zero third-party analytics or ad SDKs.</li>
+      <li><strong>Local Wi-Fi Control Only:</strong> TV discovery (Bonjour/SSDP), pairing tokens, pinned local certificates, and remote commands stay strictly inside your home Wi-Fi and iPhone Keychain / App Group storage.</li>
+      <li><strong>On-Device Microphone &amp; Speech:</strong> Microphone audio for soundbar checks stays ephemeral in memory to compute decibel differences; voice dictation enforces Apple's <code>requiresOnDeviceRecognition</code> and never uploads audio off your iPhone.</li>
+      <li><strong>Camera &amp; Depth (Color Match):</strong> Camera color measurements and LiDAR/TrueDepth distance checks are processed live in memory and are never saved or transmitted.</li>
+      <li><strong>Bluetooth &amp; HomeKit:</strong> Bluetooth scans nearby soundbar advertising names/status without connecting; HomeKit room lighting reads and restores light brightness locally through Apple HomeKit.</li>
+      <li><strong>Purchases:</strong> Subscriptions and lifetime unlocks are processed directly by Apple StoreKit 2, with optional Apple Family Sharing.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>中文说明 — 纯本地零数据收集</h2>
+    <ul>
+      <li><strong>无账号、无云端、无埋点：</strong>SofaCue 无需注册登录，不设自有云端服务器，不集成任何第三方统计、追踪或广告 SDK。</li>
+      <li><strong>纯局域网通信：</strong>电视自动发现、配对凭证、证书指纹和操控指令仅在家庭局域网与本机 Keychain / App Group 内保存，不外传。</li>
+      <li><strong>端侧麦克风与语音听写：</strong>声霸测音仅实时计算音量分贝差并立即丢弃；语音打字强制使用苹果端侧离线识别，音频永不离开您的 iPhone。</li>
+      <li><strong>相机与测距（校色比对）：</strong>仅实时读取画面色彩与观看距离，不拍照、不录像、不存储。</li>
+      <li><strong>蓝牙与 HomeKit：</strong>蓝牙仅扫描附近回音壁名称与状态而不建立音频配对；HomeKit 仅通过苹果原生框架本地调控房间灯光并执行基线还原。</li>
+      <li><strong>应用内购买：</strong>全部由 Apple StoreKit 2 托管结算并支持 Apple 家人共享，SofaCue 不接触支付信息。</li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>

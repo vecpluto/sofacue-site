@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SofaCue Support | 支持与排障</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #11100e;
+      --card: #1c1916;
+      --text: #f3efe9;
+      --muted: #b6ada1;
+      --accent: #f3a847;
+      --border: #332d26;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #faf8f5;
+        --card: #ffffff;
+        --text: #1c1916;
+        --muted: #665e54;
+        --accent: #c57614;
+        --border: #e5dfd6;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    h1 { font-size: 28px; margin-bottom: 6px; }
+    .subtitle { color: var(--muted); margin-bottom: 24px; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+    h2 { font-size: 18px; color: var(--accent); margin-top: 0; }
+    ul { padding-left: 20px; margin-bottom: 0; }
+    li + li { margin-top: 8px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>SofaCue Support / 技术支持与常见问题</h1>
+  <p class="subtitle">Local Wi-Fi TV Remote &amp; HDMI ARC Soundbar Rescue</p>
+
+  <section>
+    <h2>Supported Smart TVs over Local Wi-Fi</h2>
+    <ul>
+      <li><strong>LG webOS:</strong> LG Connect Apps / Network IP Control (supports Magic Cursor, direct keyboard, inputs, picture, HDMI ARC repair).</li>
+      <li><strong>Sony BRAVIA:</strong> Enable <em>Settings › Network › Home Network › IP Control › Authentication › Normal and Pre-Shared Key</em>.</li>
+      <li><strong>VIZIO SmartCast:</strong> Pair with the 4-digit PIN displayed on screen (supports scenes, picture, inputs, HDMI ARC repair).</li>
+      <li><strong>Samsung Tizen:</strong> Tap <em>Allow</em> on the TV prompt when connecting over port 8002.</li>
+      <li><strong>Roku:</strong> Enable <em>Settings › System › Advanced system settings › Control by mobile apps › Permissive</em>.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Common Soundbar &amp; Voice Troubleshooting / 常见问题</h2>
+    <ul>
+      <li><strong>Soundbar falls back to TV speakers on LG TVs:</strong> Turn OFF <em>Settings › General › System › Additional Settings › Quick Start+</em>, and plug the soundbar into the TV port labelled HDMI ARC / eARC.</li>
+      <li><strong>Lip-sync / Audio delay (PS5, Apple TV, Set-top boxes):</strong> Change TV Digital Sound Output to <em>Pass Through / Bypass</em> rather than PCM/Auto.</li>
+      <li><strong>Offline voice dictation unavailable:</strong> Open iOS <em>Settings › General › Keyboard › Enable Dictation</em> and ensure the offline language pack for your chosen language is downloaded.</li>
+      <li><strong>Demo Mode:</strong> Every TV tool and Smart Scene can be evaluated offline in Demo Mode without a TV on your network.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Contact &amp; Diagnostics / 联系支持</h2>
+    <p>Inside SofaCue, open <strong>Fix › Run Diagnosis</strong> to export an anonymized diagnostic summary, then attach it when contacting developer support on your hosting contact address.</p>
+  </section>
+</main>
+</body>
+</html>
